@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JEMIT Education</title>
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Estilos personalizados -->
+    <style>
+        :root {
+            --color-principal: #1E2A78;
+            --color-secundario: #415D9C;
+            --color-oscuro: #1A1A1A;
+            --color-claro: #E5E7ED;
+        }
+
+        body {
+            background-color: var(--color-claro);
+            color: var(--color-oscuro);
+        }
+
+        /* Navbar */
+        .navbar-custom {
+            background-color: var(--color-oscuro);
+        }
+
+        .navbar-custom .nav-link,
+        .navbar-custom .navbar-brand {
+            color: var(--color-claro) !important;
+        }
+
+        /* Hero */
+        .hero {
+            background-color: var(--color-principal);
+            color: white;
+        }
+
+        /* Botones */
+        .btn-custom {
+            background-color: var(--color-secundario);
+            color: white;
+            border: none;
+        }
+
+        .btn-custom:hover {
+            background-color: var(--color-principal);
+        }
+
+        /* Tarjetas */
+        .card {
+            background-color: white;
+            border: 1px solid var(--color-secundario);
+        }
+
+        .card-title {
+            color: var(--color-principal);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--color-oscuro);
+            color: var(--color-claro);
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container">
+        <a class="navbar-brand" href="#">JEMIT Education</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#cursos">Cursos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero text-center py-5" id="inicio">
+    <div class="container">
+        <h1 class="display-4">Aprende a Programar desde Cero</h1>
+        <p class="lead">Clases prácticas, personalizadas y orientadas al mundo real.</p>
+        <a href="#cursos" class="btn btn-custom btn-lg">Ver Cursos</a>
+    </div>
+</header>
+
+<!-- SECCIÓN DE CURSOS -->
+<section class="py-5" id="cursos">
+    <div class="container">
+        <h2 class="text-center mb-4" style="color: var(--color-principal);">Nuestros Cursos</h2>
+
+        <!-- ✔ AQUÍ SE AÑADIÓ justify-content-between -->
+        <div class="row g-4 justify-content-between">
+
+            <!-- Curso 1 -->
+            <div class="col-md-6">
+                <div class="card h-100 shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">Programación en Minecraft</h5>
+                        <p class="card-text">Ideal para aquellos niños y adultos que quieran empezar en el mundo de la programación. Para ello se utilizará el videojuego Minecraft con Java como referencia.</p>
+                    </div>
+                    <div class="card-footer text-center">
+                        <a href="#" class="btn btn-custom">Más información</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Curso 2 -->
+            <div class="col-md-6">
+                <div class="card h-100 shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">Clases particulares</h5>
+                        <p class="card-text">HTML, CSS, JavaScript, Bootstrap, Node.js y bases de datos son algunos de los lenguajes que se verán en las clases grupales enfocadas en cada alumno.</p>
+                    </div>
+                    <div class="card-footer text-center">
+                        <a href="#" class="btn btn-custom">Más información</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="py-5" id="contacto">
+    <div class="container">
+        <h2 class="text-center mb-4" style="color: var(--color-principal);">Contacto</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">Nombre</label>
+                        <input type="text" class="form-control" placeholder="Tu nombre">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Correo electrónico</label>
+                        <input type="email" class="form-control" placeholder="email@ejemplo.com">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Mensaje</label>
+                        <textarea class="form-control" rows="4" placeholder="Escribe tu consulta"></textarea>
+                    </div>
+                    <button class="btn btn-custom w-100">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-3">
+    <p class="mb-0">© JEMIT Education 2025 - Todos los derechos reservados</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

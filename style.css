@@ -1,0 +1,14 @@
+header a:hover{
+    color:aliceblue;
+}
+
+a.btn-lg{
+    text-decoration: none;
+    text-emphasis: none;
+    color:#415D9C;
+    background-color: #E5E7ED;
+}
+
+.card-footer a:hover{
+    color:#415D9C;
+}
